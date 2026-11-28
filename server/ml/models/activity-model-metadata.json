@@ -1,0 +1,53 @@
+{
+  "modelName": "FitSync Activity Level Model",
+  "algorithm": "Random Forest Classifier",
+  "predictionTarget": "Next-Day Activity Level",
+  "targetEncoding": {
+    "Low": 0,
+    "Moderate": 1,
+    "High": 2
+  },
+  "featureNames": [
+    "age",
+    "height",
+    "weight",
+    "targetCalories",
+    "targetWater",
+    "targetSleep",
+    "steps",
+    "stepGoal",
+    "stepCompletion",
+    "workoutCount",
+    "workoutDuration",
+    "caloriesBurned",
+    "nutritionCalories",
+    "protein",
+    "carbs",
+    "fats",
+    "water",
+    "waterCompletion",
+    "sleepHours",
+    "sleepQuality",
+    "sleepCompletion",
+    "bmi",
+    "calorieRatio",
+    "calorieBalance"
+  ],
+  "numberOfFeatures": 24,
+  "trainingRecords": 4,
+  "classDistribution": {
+    "Low": 2,
+    "Moderate": 2,
+    "High": 0
+  },
+  "hyperparameters": {
+    "seed": 42,
+    "maxFeatures": 0.7,
+    "replacement": false,
+    "nEstimators": 5
+  },
+  "trainingAccuracy": 0.75,
+  "trainingAccuracyPercentage": 75,
+  "correctPredictions": 3,
+  "note": "Training accuracy is used only for pipeline verification because the current dataset is too small for research-grade evaluation."
+}

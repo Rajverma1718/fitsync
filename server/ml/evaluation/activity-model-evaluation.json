@@ -1,0 +1,47 @@
+{
+  "model": "Random Forest Classifier",
+  "target": "Next-Day Activity Level",
+  "evaluationStatus": "insufficient_data",
+  "totalRecords": 4,
+  "classDistribution": {
+    "Low": 2,
+    "Moderate": 2,
+    "High": 0
+  },
+  "featureCount": 24,
+  "featureNames": [
+    "age",
+    "height",
+    "weight",
+    "targetCalories",
+    "targetWater",
+    "targetSleep",
+    "steps",
+    "stepGoal",
+    "stepCompletion",
+    "workoutCount",
+    "workoutDuration",
+    "caloriesBurned",
+    "nutritionCalories",
+    "protein",
+    "carbs",
+    "fats",
+    "water",
+    "waterCompletion",
+    "sleepHours",
+    "sleepQuality",
+    "sleepCompletion",
+    "bmi",
+    "calorieRatio",
+    "calorieBalance"
+  ],
+  "minimumRecordsRequired": 20,
+  "metrics": {
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1Score": null
+  },
+  "message": "Evaluation skipped because the current real dataset is too small for reliable performance measurement.",
+  "recommendation": "Collect more real user-day records and perform proper cross-validation."
+}
